@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "felsok"
+version = "0.2.0"
+description = "Felsok – Textual + PDB debugger with separate TUI/CLI entrypoints"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "textual>=0.50.0",
+  "rich>=13.7.0",
+  "typer>=0.12.0",
+]
+
+[project.scripts]
+felsok = "felsok.cli:app"         # non-interactive, Typer
+felsok-tui = "felsok.tui_main:main"  # interactive Textual, no Typer involved

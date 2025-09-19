@@ -1,0 +1,135 @@
+# -------------------------------
+# Python
+# -------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+__pycache__
+issues.md
+tmp_test.py
+test.py
+
+# C extensions
+*.so
+*.pyd
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Installer logs
+pip-log.txt
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+.tox/
+.nox/
+.pytest_cache/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+nosetests.xml
+test-results/
+junit*.xml
+htmlcov/
+.cache/
+.pylint.d/
+
+# Type checkers / linters
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# Profiling / benchmarks
+*.prof
+*.lprof
+.benchmarks/
+
+# Virtual environments
+.env
+.env.*
+!.env.example
+!.env.sample
+.venv
+.venv*/
+venv/
+venv*/
+ENV/
+env/
+env*/
+.python-version
+.direnv/
+.envrc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Documentation
+docs/_build/
+site/
+
+# Local databases
+*.sqlite3
+*.db
+
+# OS / Editor junk
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+._*
+*~
+*.swp
+*.swo
+*.orig
+*.bak
+*.tmp
+*.temp
+*.log
+logs/
+debug.log
+
+# IDEs / Editors
+.idea/
+.vscode/
+*.code-workspace
+.history/
+*.iml
+.project
+.settings/
+
+# Node (occasionally used in docs or UI tooling)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# PEP 582
+__pypackages__/
+
